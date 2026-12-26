@@ -4,13 +4,9 @@ The CAD File Manager is a full-stack web application designed to help users uplo
 
 ## 🎥 Demo
 
-A short demo video showcasing the core functionality of the CAD File Manager is included in this repository.  
-The demo highlights user authentication, CAD file uploads, file listings, and job tracking.
+[▶️ Watch the demo video](DEMO_VIDEO_LINK)
 
-📁 Demo location: demo/
-🎬 File format: .mp4 (managed via Git LFS)
-
-> The demo video is included directly in the repository for easy viewing and is managed using Git Large File Storage (Git LFS) to keep the repository lightweight and maintainable.
+<!-- TODO: upload the demo (YouTube unlisted, or drag a short clip into this README on GitHub) and replace DEMO_VIDEO_LINK -->
 
 ## Features
 
